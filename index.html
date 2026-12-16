@@ -13,6 +13,8 @@
   <meta property="og:description" content="Organizamos hoje. Fortalecemos o amanhã." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.rcgestaoestrategia.com.br/" />
+  <meta property="og:image" content="https://www.rcgestaoestrategia.com.br/robson.jpg" />
+  <meta property="og:image:alt" content="Robson Costa Ferreira, fundador da RC Gestão &amp; Estratégia" />
   <meta name="theme-color" content="#041226" />
   <meta property="og:locale" content="pt_BR" />
   <meta name="robots" content="index,follow" />
@@ -800,6 +802,37 @@
       .hero-meta-item:last-child{border-bottom:0}
     }
 
+    /* Foto real do fundador + acesso ao sistema */
+    .nav-links a.nav-system{
+      border:1px solid rgba(212,175,55,.65);border-radius:999px;
+      padding:9px 16px;color:var(--gold-soft);white-space:nowrap;
+      transition:.2s ease;
+    }
+    .nav-links a.nav-system:hover{background:var(--gold);color:var(--navy)}
+    .btn-system{border-color:rgba(212,175,55,.65);color:var(--gold-soft)}
+    .btn-system:hover{background:var(--gold);color:var(--navy);transform:translateY(-2px)}
+    .consultant-card{grid-template-columns:300px 1fr}
+    .consultant-photo{
+      margin:0;position:relative;
+    }
+    .consultant-photo img{
+      display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;
+      border-radius:24px;border:1px solid rgba(212,175,55,.55);
+      box-shadow:0 28px 65px rgba(0,0,0,.35),0 0 0 6px rgba(255,255,255,.035);
+    }
+    .consultant-photo figcaption{
+      margin-top:14px;text-align:center;font-size:.82rem;font-weight:700;
+      letter-spacing:.08em;text-transform:uppercase;color:var(--gold-soft);
+    }
+    @media (max-width:920px){
+      .consultant-card{grid-template-columns:1fr}
+      .consultant-photo{max-width:360px;width:100%;margin:0 auto}
+    }
+    @media (max-width:620px){
+      .consultant-photo{max-width:320px}
+      .nav-links a.nav-system{text-align:center}
+    }
+
   </style>
 </head>
 
@@ -823,6 +856,7 @@
         <a href="#sistema">Sistema</a>
         <a href="#consultor">Consultor</a>
         <a href="#contato">Contato</a>
+        <a class="nav-system" href="https://sistema.rcgestaoestrategia.com.br" target="_blank" rel="noopener">Acessar o sistema ↗</a>
       </nav>
 
       <a class="btn btn-dark" href="https://wa.me/5538990722802?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20RC%20Gest%C3%A3o%20%26%20Estrat%C3%A9gia%20e%20gostaria%20de%20conversar%20sobre%20minha%20empresa." target="_blank" rel="noopener">
@@ -853,6 +887,7 @@
             Conversar com a RC ↗
           </a>
           <a class="btn btn-outline" href="#metodo">Conhecer o Método RC ↓</a>
+          <a class="btn btn-system" href="https://sistema.rcgestaoestrategia.com.br" target="_blank" rel="noopener">Acessar o sistema ↗</a>
         </div>
 
         <div class="hero-meta">
@@ -1117,7 +1152,9 @@
         <p style="margin-top:12px"><strong>Transparência:</strong> hoje o sistema organiza a operação da empresa. Emissão de nota fiscal, folha de pagamento oficial e integração bancária automática ainda não fazem parte dele.</p>
         <div class="hero-actions" style="margin-top:24px">
           <a class="btn btn-primary" href="https://wa.me/5538990722802?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20RC%20System%20Master%20para%20minha%20empresa." target="_blank" rel="noopener">Pedir apresentação no WhatsApp ↗</a>
+          <a class="btn btn-system" href="https://sistema.rcgestaoestrategia.com.br" target="_blank" rel="noopener">Acessar o sistema ↗</a>
         </div>
+        <p style="margin-top:14px;font-size:.92rem">Já é cliente? Entre com o código da sua empresa, seu login e sua senha em <a href="https://sistema.rcgestaoestrategia.com.br" target="_blank" rel="noopener" style="color:var(--gold-soft);text-decoration:underline">sistema.rcgestaoestrategia.com.br</a>.</p>
         <small>Lançamento da RC em 15/03/2027, em Mirabela e região. Valores e condições são apresentados no atendimento, conforme o tamanho e a necessidade da empresa.</small>
       </div>
     </section>
@@ -1125,7 +1162,10 @@
     <section class="section" id="consultor">
       <div class="container">
         <div class="consultant-card">
-          <div class="initials" aria-label="Robson Costa Ferreira">RCF</div>
+          <figure class="consultant-photo">
+            <img src="robson.jpg" alt="Robson Costa Ferreira, fundador da RC Gestão &amp; Estratégia" width="800" height="1067" loading="lazy" />
+            <figcaption>Robson Costa Ferreira • Fundador</figcaption>
+          </figure>
           <div>
             <span class="eyebrow">Consultor responsável</span>
             <h2>Robson Costa Ferreira</h2>
